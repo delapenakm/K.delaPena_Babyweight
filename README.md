@@ -1,0 +1,14 @@
+# **Comparing Linear Regression Model _vs._ Multi-Layer Perceptron Neural Network when predicting Babies Birth Weights.** 
+Course: Wheaton College, Massachusetts COMP 255 (Artificial Intelligence) - Final Project
+
+Dataset: The Child Health and Development Studies from 1960-1967 among women in the Kaiser Foundation Health in the San Fransisco East Bay Area (`babydata_output.csv`)
+
+Programmer: Kathleen de la Pena
+
+## **File Overview**
+(`babydata_output.csv`) - CSV file containing 1236 observations of pregnancies among women in the San Fransisco East Bay Area from 1960-1967. Contains 8 columns, with 'case' being used to specify specific observation
+
+(`BabyWeightmodels.ipynb`) - Jupyter Notebook going over how each model was built, and how comparison was conducted
+
+## **Overview of Project**
+I originally used this dataset in a different class (MAT251 - Methods of Data Analysis) for a project using RStudio and the R programming language to identify a best-fit linear regression model from scratch. 
