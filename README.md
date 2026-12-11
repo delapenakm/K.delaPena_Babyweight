@@ -25,7 +25,7 @@ I originally used this dataset in a different class (MAT251 - Methods of Data An
 *  Step 5: Cross Validation
 
 ## **How to Run**
-* Ensure every cell in `BabyWeightmodels.ipynb` is ran, especially the cell listed under Step 0. This includes all imports necessary to run later steps. Every cell needs to be ran in order it appears (i.e. Step 0 must be run before Step 1, and so on), so that the training/testing groups from Step 2 are created.
+* Ensure every cell in `BabyWeightmodels.ipynb` is ran, especially the cell listed under Step 0. This includes all imports necessary to run later steps. Every cell needs to be ran in order it appears (i.e. Step 0 must be run before Step 1, and so on).
 
 ## **Findings**
 Both models had similar R-squared and RMSE (typical prediction error) values, showing that one model is not performing much better than the other. The R-squared values sat around 0.26, meaning about only 26% of the variation in the data is explained by the models. The data can not explain all the possibilities of variation in the data such as health conditions or access to healthcare, meaning only so much can be explained by this particular dataset. 
